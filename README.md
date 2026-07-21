@@ -1,5 +1,7 @@
 # virtualmin-nginx-ssl-toolkit
 
+> **Status:** Active development — contributions welcome!
+
 A practical collection of Bash scripts, Nginx configuration templates, and SSL/TLS automation utilities for **Virtualmin** server administration on **AlmaLinux**.
 
 ---
